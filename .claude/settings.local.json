@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd D:/Code/td-recipe-planner && rm -f src/app/explore.tsx src/global.css src/constants/theme.ts src/hooks/use-color-scheme.ts src/hooks/use-color-scheme.web.ts src/hooks/use-theme.ts && rm -f src/components/animated-icon.module.css src/components/animated-icon.tsx src/components/animated-icon.web.tsx src/components/app-tabs.tsx src/components/app-tabs.web.tsx src/components/external-link.tsx src/components/hint-row.tsx src/components/themed-text.tsx src/components/themed-view.tsx src/components/web-badge.tsx src/components/ui/collapsible.tsx && rmdir src/components/ui && echo \"Source files cleaned\")",
+      "Bash(cd D:/Code/td-recipe-planner && rm -f scripts/reset-project.js && rmdir scripts && rm -f assets/images/expo-badge.png assets/images/expo-badge-white.png assets/images/expo-logo.png assets/images/logo-glow.png \"assets/images/react-logo.png\" \"assets/images/react-logo@2x.png\" \"assets/images/react-logo@3x.png\" assets/images/tutorial-web.png && rm -rf assets/images/tabIcons && rm -rf assets/expo.icon && echo \"Assets and scripts cleaned\")",
+      "Bash(cd D:/Code/td-recipe-planner && mkdir -p src/features/auth src/features/recipe src/features/mealplan src/features/shopping src/store src/api src/types backend && echo \"Directories created\")"
+    ]
+  }
+}
